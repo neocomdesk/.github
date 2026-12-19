@@ -17,12 +17,11 @@ All your characters, skills, industry, market and ships in one place.
 
 | Area | What you get |
 | --- | --- |
-| **Characters and skills** | Many characters side by side, training queues, and skill plans with a remap optimizer |
-| **Industry** | Build plans with materials, job fees, build-vs-buy and profit against live hub prices |
-| **Ships** | Fittings calculated from your real skills, fit comparison, and a 3D ship viewer |
-| **Market** | Order books, price history and alerts, appraisals and hauling opportunities |
-| **Mining and PI** | ISK/hr, moon rental tax ledger, colony expiry warnings and a chain planner |
-| **Corp tools** | Structures, moon extractions, roster, assets and wallet for those with the roles |
+| **Home** | Overview board of everything on a clock, alts side by side, alerts with push, search and paste anywhere |
+| **Progression** | Skill plans with a remap optimizer, build plans and profit, ship fitting, mining and moon rent, planetary industry, safe routes, star map and pilot lookup |
+| **Economy** | Market by region or jump range, open orders, stock lists, appraisal, hauling, wallet and net worth, LP store, assets, contracts and courier hauls |
+| **Social** | EVE mail, calendar, fleet ops with attendance and payouts, contacts and standings, Communities |
+| **Corporation** | Corp board, members, wallet, assets, structures, moons and mining tax, SRP, vetting |
 
 <table>
 <tr>
@@ -31,7 +30,7 @@ All your characters, skills, industry, market and ships in one place.
 </tr>
 </table>
 
-Sign in with EVE SSO. There is nothing to download: use it in the browser, or install it to your desktop or home screen.
+Sign in with EVE SSO, or use fitting, market, build plans and routes without signing in. There is nothing to download: use it in the browser, or install it to your desktop or home screen.
 
 ## Repositories
 
