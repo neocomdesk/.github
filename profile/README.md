@@ -15,7 +15,7 @@ All your characters, skills, industry, market and ships in one place.
 
 ## What it does
 
-| | |
+| Area | What you get |
 | --- | --- |
 | **Characters and skills** | Many characters side by side, training queues, and skill plans with a remap optimizer |
 | **Industry** | Build plans with materials, job fees, build-vs-buy and profit against live hub prices |
